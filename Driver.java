@@ -17,12 +17,11 @@ public class Driver {
 		//save to file
         double[] rep1 = {6, -2, 5};   // 6-2x+5x^3
         int[]    deg1 = {0, 1, 3};
-        Polynomial p = new Polynomial(rep1, deg1);
-        System.out.println("p from arrays:   saved-format =");
+        Polynomial p = new Polynomial(rep1, deg1); 
         p.saveToFile("C:\\Users\\mushroom\\Desktop\\p_out.txt"); 
 
-        //construct from string
-        Polynomial q = new Polynomial(new File("C:\\Users\\mushroom\\Desktop\\123.txt"));
+        //construct from file
+        Polynomial q = new Polynomial(new File("C:\\Users\\mushroom\\Desktop\\123.txt")); //a polynomial in expected format
         q.saveToFile("C:\\Users\\mushroom\\Desktop\\q_out.txt");
 
         //addition
